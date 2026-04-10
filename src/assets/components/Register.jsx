@@ -37,11 +37,11 @@ export const Register = () => {
   };
 
   return (
-    <main className="container--login">
-      <dialog className="dialog dialog--auth" ref={existDialog}>
+    <main className="bg-gray-700 min-h-screen">
+      <dialog classname="bg-gray-50" ref={existDialog}>
         <div>User does not exist</div>
         <button
-          className="button--close"
+          className="blue-400"
           onClick={(e) => existDialog.current.close()}
         >
           Close
@@ -49,76 +49,80 @@ export const Register = () => {
       </dialog>
 
       <section>
-        <form className="form--login" onSubmit={handleRegister}>
-          <h1 className="text-4xl mt-7 mb-3">Gamer Rater</h1>
-          <h2 className="text-xl mb-10">Register new account</h2>
-          <fieldset className="mb-4">
-            <label htmlFor="firstName"> First name </label>
+        <form className="bg-gray-700 flex flex-col" onSubmit={handleRegister}>
+          <h1 className="text-4xl text-white mt-7 mb-3 flex justify-center">
+            Gamer Rater
+          </h1>
+          <h2 className="text-xl text-white mb-10 flex justify-center">
+            Register new account
+          </h2>
+          <fieldset className="mb-4 text-white flex justify-center">
+            <label htmlFor="firstName"> First name: </label>
             <input
               type="text"
               id="firstName"
               value={firstName}
               onChange={(evt) => setFirstName(evt.target.value)}
-              className="form-control"
-              placeholder=""
+              className="text text-white pl-2"
+              placeholder="Input First Name"
               required
               autoFocus
             />
           </fieldset>
-          <fieldset className="mb-4">
-            <label htmlFor="lastName"> Last name </label>
+          <fieldset className="mb-4 text-white flex justify-center">
+            <label htmlFor="lastName"> Last name: </label>
             <input
               type="text"
               id="lastName"
               value={lastName}
               onChange={(evt) => setLastName(evt.target.value)}
-              className="form-control"
-              placeholder=""
+              className="text text-white pl-2"
+              placeholder="Input Last Name"
               required
               autoFocus
             />
           </fieldset>
-          <fieldset className="mb-4">
-            <label htmlFor="inputEmail"> Email address </label>
+          <fieldset className="mb-4 text-white flex justify-center">
+            <label htmlFor="inputEmail"> Email address: </label>
             <input
               type="email"
               id="inputEmail"
               value={email}
               onChange={(evt) => setEmail(evt.target.value)}
-              className="form-control"
-              placeholder="Email address"
+              className="text text-white pl-2"
+              placeholder="Input Email"
               required
               autoFocus
             />
           </fieldset>
-          <fieldset className="mb-4">
-            <label htmlFor="inputUsername"> Username </label>
+          <fieldset className="mb-4 text-white flex justify-center">
+            <label htmlFor="inputUsername"> Username: </label>
             <input
               type="text"
               id="inputUsername"
               value={username}
               onChange={(evt) => setUsername(evt.target.value)}
-              className="form-control"
-              placeholder="Username"
+              className="text text-white pl-2"
+              placeholder="Input Username"
               required
               autoFocus
             />
           </fieldset>
-          <fieldset className="mb-4">
+          <fieldset className="mb-4 text-white flex justify-center">
             <label htmlFor="inputPassword"> Password </label>
             <input
               type="password"
               id="inputPassword"
               value={password}
               onChange={(evt) => setPassword(evt.target.value)}
-              className="form-control"
-              placeholder="Password"
+              className="text text-white pl-2"
+              placeholder="Input Password"
             />
           </fieldset>
-          <fieldset>
+          <fieldset className="flex justify-center">
             <button
               type="submit"
-              className="button p-3 rounded-md bg-blue-800 text-blue-100"
+              className="p-3 rounded-md bg-blue-600 text-blue-100"
             >
               Register
             </button>
@@ -128,7 +132,7 @@ export const Register = () => {
       <div className="loginLinks">
         <section className="link--register">
           <Link
-            className="underline text-blue-600 hover:text-blue-800 visited:text-purple-600"
+            className="text-blue-500 hover:text-blue-800 flex justify-center"
             to="/login"
           >
             Already have an account?
